@@ -14,4 +14,4 @@ I operate production miners on **Bittensor Subnet 13 (Data Universe)** and contr
 
 **Focus:** validator correctness · incentive-mechanism fairness · miner reliability engineering
 
-**Background:** BBA (MIS) · MCSE · MCDBA · MCSD · CCNA · CompTIA. GPU mining 2019–2021.
+**Background:** B.Com · MCSE · MCDBA · MCSD · CCNA · CompTIA. GPU mining 2019–2021.
