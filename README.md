@@ -12,6 +12,8 @@ I operate production miners on **Bittensor Subnet 13 (Data Universe)** and contr
 - [#844](https://github.com/macrocosm-os/data-universe/pull/844) Don't penalize miners for validator-side OD download failures
 - [#834](https://github.com/macrocosm-os/data-universe/pull/834) Preserve None for optional fields in S3 validation
 
+**Case study:** [Eight fairness fixes merged into a live subnet's validator](case-studies/validator-fairness-fixes.md)
+
 **Focus:** validator correctness · incentive-mechanism fairness · miner reliability engineering
 
 **Background:** B.Com · MCSE · MCDBA · MCSD · CCNA · CompTIA. GPU mining 2019–2021.
