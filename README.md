@@ -14,6 +14,8 @@ Systems and data engineer since 2001. I build agentic automation, data pipelines
 
 **Case study:** [Eight fairness fixes merged into a live network's scoring code](case-studies/validator-fairness-fixes.md)
 
+**Project:** [linux-health-mcp](https://github.com/afsarctg/linux-health-mcp): read-only Linux health tools for AI agents, with a fail-closed command allowlist, untrusted-log quarantine, an agent eval harness and mutation-checked tests ([case study](https://github.com/afsarctg/linux-health-mcp/blob/main/docs/case-study-agent-harness.md))
+
 **Focus:** agentic data engineering · data pipelines & validation · production reliability and monitoring
 
 **Background:** Enterprise systems & networks since 2001 · Microsoft MCSE · MCDBA · MCSD · Cisco CCNA · CompTIA A+ / Network+ · B.Com
