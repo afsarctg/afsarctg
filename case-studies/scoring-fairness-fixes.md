@@ -2,7 +2,7 @@
 Afsar Ahmed · December 2026
 
 ## One-line summary
-While operating production nodes on a decentralised AI data network, I found eight places where its scoring code punished honest participants for its own infrastructure faults or for valid edge cases. I traced each one to a file and line, and the maintainers merged all eight between May and July 2026. A ninth fix, a request-signature check, was merged in December 2026.
+While operating production nodes on a decentralised AI data network, I found eight places where its scoring code punished honest participants for its own infrastructure faults or for valid edge cases. I traced each one to a file and line, and the maintainers merged all eight between May and July 2026. Two more were merged in December 2026: a request-signature check and a fix for padded records.
 
 ## Why it matters
 In this network the scoring code decides how every participant is ranked. When it mistakes its own infrastructure error for a participant's failure, every honest participant is ranked unfairly. Fixing that makes scoring fairer for all participants.
@@ -19,6 +19,7 @@ In this network the scoring code decides how every participant is ranked. When i
 | #891 | 28 Jul 2026 | A failure on the upload leg of the scorer's infrastructure was scored as the participant's fault | Don't penalise infrastructure failures |
 | #892 | 28 Jul 2026 | The scorer's own fetch errors cut participant credibility | Treat as "no evidence" |
 | #946 | 3 Dec 2026 | Requests were counted against a caller's rate limit before their signature was verified | Verify the signature first |
+| #948 | 7 Dec 2026 | Records padded with extra text passed validation at an inflated size | Cap how much unverified extra text is accepted |
 
 ## How the work was done
 1. Noticed a score drop in monitoring and reproduced it from logs.
