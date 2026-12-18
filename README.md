@@ -3,6 +3,7 @@
 Infrastructure and AI operations engineer: enterprise systems and networks (2001-09), and self-directed Linux and AI infrastructure since May 2025. From January 2026 I was the sole operator of a production Linux data platform, now in standby, run with AI coding agents. I specify, test and review; agents implement. I contribute fixes to open-source data infrastructure.
 
 **Open-source contributions: 10 pull requests merged into a decentralised AI data network's open-source code** (8 scoring-fairness fixes, 1 security fix, 1 validation fix; all ten are described in the case study below)
+- [#948](https://github.com/macrocosm-os/data-universe/pull/948) Measure an edited record against the archived copy, not the participant's own
 - [#946](https://github.com/macrocosm-os/data-universe/pull/946) Verify a request's signature before counting it against the caller's rate limit
 - [#892](https://github.com/macrocosm-os/data-universe/pull/892) Treat the scorer's own fetch errors as "no evidence", not participant failures
 - [#891](https://github.com/macrocosm-os/data-universe/pull/891) Don't penalise participants when the scorer's upload leg fails
